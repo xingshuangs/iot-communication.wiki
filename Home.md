@@ -16,7 +16,7 @@ Welcome to the iot-communication wiki!
 <dependency>
     <groupId>com.github.xingshuangs</groupId>
     <artifactId>iot-communication</artifactId>
-    <version>1.2.0</version>
+    <version>1.2.6</version>
 </dependency>
 ```
 
